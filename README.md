@@ -16,3 +16,5 @@ I'm getting on it now
 ohhhh I'm so much practicing into it
 <br>
 practicing this with a video call with my friend riya 😊😊😊😊😊😊😊
+<br>
+me with coding 🤍🤍🤍🤍🤍🤍🤍🤍
