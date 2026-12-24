@@ -7,7 +7,8 @@ C=committed
 
 commands you need to know are
 git status =to know current status of your unstaged and staged files
-git log --oneline => to know current ststus of saved points
+git log --oneline => to know current status of saved points basically check the checkpoints
+every commit has its own unique checkpoint
 
 managing your own projects
 making git available in our project
