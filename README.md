@@ -15,4 +15,4 @@ I'm getting on it now
 <br>
 ohhhh I'm so much practicing into it
 <br>
-practicing this with a video call
+practicing this with a video call with my friend riya 😊😊😊😊😊😊😊
