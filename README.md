@@ -12,3 +12,5 @@ on 24 december 2026 I learnt git and github
 okay so right now I'm practicing git and github and trying to get acquainted
 <br>
 I'm getting on it now
+<br>
+ohhhh I'm so much practicing into it
