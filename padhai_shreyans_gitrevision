@@ -1,0 +1,20 @@
+git installation
+
+stages:
+U=untracked
+A=added or staged
+C=committed
+
+commands you need to know are
+git status =to know current status of your unstaged and staged files
+git log --oneline => to know current ststus of saved points
+
+managing your own projects
+making git available in our project
+making a checkpoint or saved point
+    adding files
+    staging files
+    commiting files
+going back to some previous check points
+    logging everything
+    reverting back to the previous saved point
