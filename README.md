@@ -14,3 +14,5 @@ okay so right now I'm practicing git and github and trying to get acquainted
 I'm getting on it now
 <br>
 ohhhh I'm so much practicing into it
+<br>
+practicing this with a video call
