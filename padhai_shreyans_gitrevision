@@ -1,20 +1,13 @@
-git installation
-
-stages:
-U=untracked
-A=added or staged
-C=committed
-
-commands you need to know are
-git status =to know current status of your unstaged and staged files
-git log --oneline => to know current ststus of saved points
-
-managing your own projects
-making git available in our project
-making a checkpoint or saved point
-    adding files
-    staging files
-    commiting files
-going back to some previous check points
-    logging everything
-    reverting back to the previous saved point
+All the git comands That I learnt uptill now are 
+ls => it is used to see files and also in which directory you're in
+ls -a => it is used to see the secret files
+cd => it is used to change directory
+cd .. => it is used to exit from the current directory
+mkdir => it is used to create a new directory
+git add . => it is used to add the files
+git commit -m "your commit" => it is used to commit the files
+git init => to make a file or folder as available in git
+git push origin main => used to push the projects into github repo
+git clone => used to clone a file from github into your local repo
+git status => used to see the status of the file as tracked,untracked etc.
+clear => to clear the terminal 
