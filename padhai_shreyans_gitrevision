@@ -12,3 +12,5 @@ git push origin main => used to push the projects into github repo
 git clone => used to clone a file from github into your local repo
 git status => used to see the status of the file as tracked,untracked etc.
 clear => to clear the terminal 
+git init => to make a new folder as git folder
+git log => used to see the commit history of the repository
